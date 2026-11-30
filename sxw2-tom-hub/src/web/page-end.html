@@ -1,0 +1,10 @@
+</script>
+<script>
+/* Open the hub as soon as the page loads (the hub adds its own button; clicking it opens the panel). */
+(function () {
+  function open() { var b = document.getElementById('tomhub-fab'); if (b) b.click(); else setTimeout(open, 50); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', open); else open();
+})();
+</script>
+</body>
+</html>

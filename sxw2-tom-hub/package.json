@@ -1,0 +1,15 @@
+{
+  "name": "sxw2-tom-hub",
+  "version": "1.4.0",
+  "private": true,
+  "description": "SXW2 TOM Hub website (built from src/ by plain concatenation)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "node build/build.js",
+    "test": "node build/build.js && node --test test/",
+    "check": "node build/build.js --check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

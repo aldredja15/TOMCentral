@@ -1,0 +1,53 @@
+{
+ "expected2": "SXW2 - Outbound Yard - Near Miss (Vehicle Not Parked in Designated Parking Space / Hazard Lights Not In Use) On 01/09/2026 at 12:51 a DXW3 Van Driver was operating in SXW2's Outbound Yard. Upon arriving in the yard, the driver failed to comply with the site's mandatory yard safety rules in two ways; firstly by not parking their vehicle in the designated parking spaces, and secondly by failing to have their hazard lights activated whilst in the yard. A TOM Lead in the area observed the breach and immediately challenged the driver, informing the relevant manager. The weather conditions at the time were: Fine and visibility was Good. VRID: N/A - CARRIER: N/A - VEHICLE TYPE: Van - REG: LC21 OXZ. Resulting damage: NONE. Root cause: DXW3 Van Driver failed to park in the designated parking spaces and failed to activate hazard lights whilst operating in the yard, failing to adhere to SXW2's mandatory yard safety rules. Immediate Actions Taken: Driver was challenged and spoken to regarding the designated parking requirements, hazard light requirements and yard safety rules. An escalation has been raised with DXW3 and will continue until a satisfactory resolution is found. TOM Lead informed the TAM of the incident. Case entered into Austin by TOM on 05/10/2026.",
+ "cases": [
+  {
+   "date": "2026-09-01",
+   "time": "12:51",
+   "location": "Outbound Yard",
+   "issues": [
+    "5s",
+    "hazard"
+   ],
+   "reg": "LC21 OXZ",
+   "entered": "2026-10-05"
+  },
+  {
+   "date": "2026-09-02",
+   "time": "08:05",
+   "location": "Inbound Yard",
+   "issues": [
+    "seatbelt"
+   ],
+   "reg": "AB12 CDE",
+   "entered": "2026-09-03"
+  },
+  {
+   "date": "2026-09-03",
+   "time": "22:40",
+   "location": "Gatehouse",
+   "issues": [
+    "speed",
+    "hivis",
+    "language"
+   ],
+   "observer": "Area Manager",
+   "informed": "Shift Manager",
+   "weather": "Rain",
+   "visibility": "Poor",
+   "vrid": "111XYZABC",
+   "carrier": "DXW3",
+   "vehicle": "Van",
+   "reg": "XY70 ZZZ",
+   "damage": "NONE",
+   "extra": "Driver refused to stop",
+   "actions": "Driver removed from site",
+   "entered": "2026-09-04"
+  },
+  {
+   "date": "",
+   "time": "",
+   "issues": []
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SXW2 TOM Hub</title>
+<style>
+  html,body{margin:0;height:100%;background:#f3f4f6;font:14px Segoe UI,Arial,sans-serif;color:#1f2937}
+  #th-closed{max-width:520px;margin:80px auto;padding:24px;background:#fff;border:1px solid #e5e7eb;border-radius:12px;text-align:center}
+</style>
+</head>
+<body>
+<div id="th-closed">
+  <div style="font-size:26px;font-weight:800;">&#x1F3E0; SXW2 TOM Hub</div>
+  <p>The hub panel is closed. Click the <b>&#x1F3E0; TOM Hub</b> button at the bottom right to open it again.</p>
+</div>
+<script>
+/* Website adapter: gives the unchanged report code the storage functions it used in Tampermonkey.
+   Settings are saved in this browser (localStorage) under the SAME key names as before.
+   GM_setClipboard is deliberately NOT defined, so every report uses its own existing
+   fallback: navigator.clipboard.write(ClipboardItem) with HTML, then the copy-event fallback. */
+(function () {
+  'use strict';
+  window.GM_getValue = function (k, d) {
+    try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; }
+  };
+  window.GM_setValue = function (k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage full or blocked */ }
+  };
+})();
+</script>
+<script>

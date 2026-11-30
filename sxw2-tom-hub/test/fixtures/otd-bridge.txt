@@ -1,0 +1,24 @@
+SXW2 Daily OTD Bridge 29/11
+OTD: 95.42%
+(TOM + Site) OTD: 97.92%
+TDM %: 8.75%
+Total Trucks: 240
+Total Delays: 11
+TOM Controllable: -1.25% (3)
+Site Controllable: -0.83% (2)
+Carrier Controllable: -2.08% (5)
+Uncontrollable: -0.42% (1)
+TOM controllable (3x)
+RC1: x2 Late trailer close - Dock staffing short on FEN
+- LHR4 VRID: 111ABCDE2
+- DBR1 VRID: [111BCDEF3](https://trans-logistics-eu.amazon.com/fmc/execution/search/111BCDEF3)
+RC2: x1 Yard congestion 🚩
+Trailer held behind IB arrivals
+LLU 111CDEFG4 (MAN2)
+Site controllable (2x)
+RC1: x2 Sort delay - Upstream processing
+- LCY2 111DEFGH5
+- BRS1 111EFGHI6
+TOM Actions:
+CA1: Increase dock staff on FEN Owner: Jack ETA: 05/12
+CA2 - Review yard plan. Owner: TOM Lead ETA: Complete

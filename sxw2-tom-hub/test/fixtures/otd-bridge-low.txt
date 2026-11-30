@@ -1,0 +1,13 @@
+OTD: 90.00%
+(TOM + Site) OTD: 93.50%
+Total Trucks: 200
+Total Delays: 20
+TOM Controllable: -4.00% (8)
+Site Controllable: -2.50% (5)
+Carrier Controllable: -3.50% (7)
+TOM controllable (8x)
+RC1: x8 Insufficient resources - 111AAAAA1 111AAAAA2
+Site controllable (5x)
+RC1: x5 Late sort
+TOM Actions:
+CA1: Hire more staff Owner: AM
